@@ -1,0 +1,23 @@
+# --- sandi basis data ---
+db.properties
+aplikasi/db.properties
+
+# --- data keuangan nyata ---
+bukti/
+backup/
+
+# --- hasil build / artefak ---
+build/
+aplikasi/build/
+dist/
+aplikasi/dist/
+aplikasi/distribusi/
+nbproject/private/
+
+# --- sementara ---
+*.log
+*.tmp
+.tmpbuild/
+.tmp_doc_struct.txt
+.tmp_doc_text.txt
+~$*
